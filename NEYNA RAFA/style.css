@@ -1,0 +1,25 @@
+/* Menggunakan font Inter (seperti yang sudah ada) */
+body {
+    font-family: 'Inter', sans-serif;
+    /* Tambahan: Pastikan latar belakang gelap jika style.css digunakan terpisah dari kelas Tailwind di <body> */
+    background-color: #111827; /* Tailwind: bg-gray-900 */
+}
+
+/* Efek klik tombol yang lebih baik (seperti yang sudah ada) */
+.btn-calc {
+    transition: all 0.1s ease-in-out;
+}
+
+/* Efek tombol aktif/tertekan: Saat tombol ditekan, ia sedikit mengecil (transform: scale) dan bayangannya berubah. */
+.btn-calc:active {
+    transform: scale(0.95);
+    /* Sedikit modifikasi bayangan agar terlihat menyala di dark mode */
+    box-shadow: 0 0 10px rgba(139, 92, 246, 0.4); /* Bayangan ungu */
+}
+
+/* Kustomisasi tampilan input saat aktif (misalnya saat fokus karena keyboard input, meskipun di sini 'readonly') */
+#display:focus {
+    /* Menambahkan border ungu tipis saat fokus */
+    border: 1px solid #a78bfa; /* Tailwind: border-purple-400 */
+    outline: none;
+}
